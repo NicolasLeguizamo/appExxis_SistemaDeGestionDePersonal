@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema CRUD - Personas</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+<div class="container py-5">
+    <!-- Header -->
+    <div class="text-center mb-5">
+        <h1 class="display-4 mb-3">Sistema de Gestión de Personas</h1>
+        <p class="lead text-muted">Operaciones CRUD con Fetch API y AJAX</p>
+        <hr class="my-4">
+    </div>
+
+    <!-- Tarjetas de Operaciones -->
+    <div class="row g-4">
+        <!-- Crear -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 border-success shadow-sm hover-shadow">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <span style="font-size: 3rem;">➕</span>
+                    </div>
+                    <h3 class="card-title h5 mb-3">Crear</h3>
+                    <p class="card-text text-muted small">
+                        Registra nuevas personas en el sistema con formulario validado
+                    </p>
+                    <a href="php/crear.php" class="btn btn-success btn-lg w-100 mt-3">
+                        Crear Persona
+                    </a>
+                </div>
+                <div class="card-footer bg-success bg-opacity-10 border-success">
+                    <small class="text-success">✓ Validación completa</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leer -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 border-primary shadow-sm hover-shadow">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <span style="font-size: 3rem;">📖</span>
+                    </div>
+                    <h3 class="card-title h5 mb-3">Leer</h3>
+                    <p class="card-text text-muted small">
+                        Consulta el listado completo con búsqueda en tiempo real
+                    </p>
+                    <a href="php/leer.php" class="btn btn-primary btn-lg w-100 mt-3">
+                        Ver Personas
+                    </a>
+                </div>
+                <div class="card-footer bg-primary bg-opacity-10 border-primary">
+                    <small class="text-primary">✓ Búsqueda instantánea</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Actualizar -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 border-warning shadow-sm hover-shadow">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <span style="font-size: 3rem;">✏️</span>
+                    </div>
+                    <h3 class="card-title h5 mb-3">Actualizar</h3>
+                    <p class="card-text text-muted small">
+                        Edita múltiples registros simultáneamente de forma masiva
+                    </p>
+                    <a href="php/actualizar.php" class="btn btn-warning btn-lg w-100 mt-3 text-dark">
+                        Editar Personas
+                    </a>
+                </div>
+                <div class="card-footer bg-warning bg-opacity-10 border-warning">
+                    <small class="text-warning">✓ Edición masiva</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Eliminar -->
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 border-danger shadow-sm hover-shadow">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <span style="font-size: 3rem;">🗑️</span>
+                    </div>
+                    <h3 class="card-title h5 mb-3">Eliminar</h3>
+                    <p class="card-text text-muted small">
+                        Elimina registros con confirmación de seguridad
+                    </p>
+                    <a href="php/eliminar.php" class="btn btn-danger btn-lg w-100 mt-3">
+                        Borrar Personas
+                    </a>
+                </div>
+                <div class="card-footer bg-danger bg-opacity-10 border-danger">
+                    <small class="text-danger">✓ Confirmación requerida</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Información Adicional -->
+    <div class="card mt-5 border-info">
+        <div class="card-header bg-info bg-opacity-10">
+            <h5 class="mb-0">ℹ️ Información del Sistema</h5>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <h6>Características:</h6>
+                    <ul class="small">
+                        <li>✅ Doble método de comunicación: Fetch API y AJAX</li>
+                        <li>✅ Validación de formularios en frontend y backend</li>
+                        <li>✅ Prepared statements para prevenir SQL injection</li>
+                        <li>✅ Interfaz responsive con Bootstrap 5</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h6>Tecnologías:</h6>
+                    <ul class="small">
+                        <li><strong>Frontend:</strong> HTML5, Bootstrap 5, JavaScript ES6+</li>
+                        <li><strong>Backend:</strong> PHP 8.x con MySQLi</li>
+                        <li><strong>Base de datos:</strong> MySQL 9.4</li>
+                        <li><strong>Arquitectura:</strong> Modular y reutilizable</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center mt-5 text-muted">
+        <hr>
+        <p class="small mb-0">
+            Sistema CRUD de Personas v2.0 | Refactorizado con mejores prácticas
+        </p>
+    </footer>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+<!-- Estilos adicionales -->
+<style>
+    .hover-shadow {
+        transition: all 0.3s ease;
+    }
+    .hover-shadow:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    }
+    .card {
+        transition: transform 0.2s;
+    }
+</style>
+</body>
+</html>
